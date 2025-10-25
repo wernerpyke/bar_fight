@@ -1,0 +1,44 @@
+{"frames": {
+
+"rewards_background.png":
+{
+	"frame": {"x":1,"y":145,"w":360,"h":510},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":360,"h":510},
+	"sourceSize": {"w":360,"h":510}
+},
+"rewards_button.png":
+{
+	"frame": {"x":93,"y":1,"w":310,"h":70},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":310,"h":70},
+	"sourceSize": {"w":310,"h":70}
+},
+"rewards_cancel_button.png":
+{
+	"frame": {"x":1,"y":1,"w":90,"h":69},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":1,"w":90,"h":69},
+	"sourceSize": {"w":90,"h":70}
+},
+"rewards_confirm_button.png":
+{
+	"frame": {"x":1,"y":73,"w":230,"h":70},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":230,"h":70},
+	"sourceSize": {"w":230,"h":70}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "rewards.png",
+	"format": "RGBA8888",
+	"size": {"w":512,"h":506},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:3598c45be1bd253aeb53874151165fd0:8c5cd694f5624375dda11d40a7d1e1be:4136434aca68e8ab0a7f8b95d3d87c92$"
+}
+}

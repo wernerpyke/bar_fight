@@ -1,0 +1,224 @@
+
+
+Promise rejection:Error: WebGL unsupported in this browser, use "pixi.js-legacy" for fallback canvas2d support.
+Error: Failed to load element using: IMG
+Could not load resources: Error: Cannot add resources while the loader is running.
+TypeError: null is not an object (evaluating 't[e]') source:https://barfight.io/src.3e8bf6b8.js lineno:116
+Cannot read property 'scale' of null source:https://barfight.io/src.3e8bf6b8.js lineno:154
+Cannot read property 'flipped' of null source:https://barfight.io/src.3e8bf6b8.js lineno:146
+Cannot read property 'popUp' of null source:https://barfight.io/src.3e8bf6b8.js lineno:132
+null is not an object (evaluating 'this.player.isActive') source:https://barfight.io/src.3e8bf6b8.js lineno:132
+null is not an object (evaluating 'e.x') source:https://barfight.io/src.3e8bf6b8.js lineno:154
+
+
+
+NEXT UP:
+
+- Story
+    - 
+
+
+
+https://www.fiverr.com/penzilladraws
+
+
+==== TODO ====
+
+- Make effect counters clickable
+
+- Text labels
+        card titles and descriptions
+            Card.description
+
+        RewardsContainer()
+            - dialog title
+            - Rest description
+        RewardsContainer._confirmUpgradeCard()
+
+- Opponent sprite flip
+    http://scottmcdonnell.github.io/pixi-examples/index.html?s=demos&f=texture-rotate.js&title=Texture%20Rotate
+
+- Scrolling
+    https://github.com/davidfig/pixi-scrollbox
+    https://codepen.io/wiledal/pen/ZYoNEa
+
+- Electron
+    https://github.com/LAGameStudio/pixitron
+
+- PWA
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"/>
+    <meta name="viewport" content="viewport-fit=cover, width=device-width, initial-scale=1, user-scalable=no">
+
+https://everything2.com/?node=thismeansnothing
+
+
+
+
+==== Potential Cards ====
+
+Effect: Dizzy - Cards played have a % chance of having no effect
+
+Buff: Survivor - cannot die in the next x turns
+
+Buff: Energy Drink - gain an extra 1 energy when you discard a card during this round.
+
+Buff: Dodge - 
+
+Attack: First strike - Deal 6 damage minus 1 for each attack played this round
+
+Attack: Repeater - deal 1 damage plus the damage from previous card.
+
+Buff: Combo Breaker - opponent cannot play more than one attack card in their next turn
+
+? Gauss: somehow electric
+
+Debuff: Raiders of the Temple of Forgetfulness - ?
+
+Debuff: Super Bamboozle - insert useless cards into opponent deck
+
+Buff: Muscle up - Upgrade a(ALL) card(s) in your hand for the rest of combat.
+
+Buff: Start Over - discard all cards and gain 2 actions this turn.
+
+Buff: Get Rich - Reduce the cost of cards in your hand to 1 this turn(combat).
+
+Buff: Accuracy - attacks deal 2 more damage for 1/2 turns.
+
+==== BALANCING ====
+
+- 
+
+=== Difficulty Settings ===
+
+- Equal footing
+- Opponent starts
+- No second heal card
+
+==== Ideas ====
+
+- Rolling hit counter for HP with ability to play a heal card (as per Earthbound)
+
+- Meteorfall: bear hand and dust clouds (feels like a tabletop card game)
+
+- Level clock: - Rounds? Does some intensity/temperature increase per round?
+
+=== Multiplayer ===
+
+https://github.com/endel/colyseus-tic-tac-toe
+https://github.com/colyseus/colyseus
+
+- Gun Rounds
+- https://www.newgrounds.com/games
+- https://www.newgrounds.com/portal/view/738688
+
+
+https://defold.com/
+https://www.gamesparks.com/
+https://gamebalanceconcepts.wordpress.com/2010/07/21/level-3-transitive-mechanics-and-cost-curves/
+
+
+=== Rules ===
+
+- CardContainer._playCard()
+    Important note, the current energy check is only done for flipped cards
+    This means that playing an unflipped card (from the deck) can be done without
+    The player needing enough energy to do so - it's a risk/reward thing
+    BUT
+    Game.playCard(cardIsFlipped=false)
+        Penalise blind plays, as follows:
+        // if character has enough energy
+        //  energy -= Math.floor(card.cost * 0.5)
+        // else
+        //  health -= Math.floor((card.cost - character.energy.current) / 2)
+
+- Game.playCard()
+    Attacker effects are applied before defender effects
+    This does mean that, in some cases, the attacker can get a buff effect prior
+    To that card being canceled by the defender's effects
+
+- Character.setLevel()
+    If the player's health is being boosted
+    and current=max then boost both
+
+- Game.cardActionPlaysOppositeCard()
+    Used by Debuff.Raid
+    The playedBy character's energy needs to be restored after this card is played
+
+- Rewards()
+    Cannot use the same reward type twice in a row
+
+- CardHandler.shuffleDeck()
+    When starting a match, the player's opening hand should:
+      - favour their current health/energy situation
+      - if health >= 30% of max, then have at least one attack in the opening hand
+      - if health < 30%, then have at least one heal in the opening hand
+
+
+=== Cards ===
+
+Attack: Shake - Deal 2 damage and reduce opponent energy by 2.
+
+Attack: Fists of Fury - Deal 8 damage. Every time this card is played, increase its damage by 5(8) for this combat.
+
+Heal: Blossom - Heal for x and an additional y for each other card played this round.
+
+Debuff: Stun - apply Stun with 30/50/70%
+    Effect: Stun - attacks deal % less damage
+
+=== Lawyer ===
+
+Attack: Paper Cut == Slide // 1 damage
+Attack: Lecture - like slam => reduce own health by 15%
+Attack: Legal Brief - 2 damage and 2 energy
+
+Heal: Take Advice - heal but -20% energy
+Heal: Rest
+
+Buff: Prepare == Flex
+
+Debuff: Block First Aid - Opponent cannot heal in their next round
+Debuff: Slap Yourself - Opponent takes 1 damage when playing an attack card in their next round.
+
+Debuff: Bamboozle - Shuffle opponent's deck
+
+
+=== Nurse ===
+
+Buff: Health Potion - Increase heal effects by 30% during this round.
+
+=== Teacher ===
+
+Buff: Ghost Guardian - The next 1/2/3 of the opponent's attacks and debuffs have no effect
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

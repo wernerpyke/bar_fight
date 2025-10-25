@@ -1,0 +1,25 @@
+{
+    "dir": "ltr",
+    "lang": "English",
+    "name": "Bar Fight!",
+    "short_name": "Bar Fight!",
+    "scope": "/",
+    "display": "fullscreen",
+    "start_url": "/index.html",
+    "background_color": "#31b2d9",
+    "theme_color": "#31b2d9",
+    "description": "Bar Fight! Tokyo Showdown, a fast-paced, single-player, roguelite card game.",
+    "orientation": "portrait",
+    "related_applications": [],
+    "prefer_related_applications": false,
+    "icons": [
+      { "src": "/assets/icons/icon-72.png", "sizes": "72x72", "type": "image/png" },
+      { "src": "/assets/icons/icon-96.png", "sizes": "96x96", "type": "image/png" },
+      { "src": "/assets/icons/icon-128.png", "sizes": "128x128", "type": "image/png" },
+      { "src": "/assets/icons/icon-144.png", "sizes": "144x144", "type": "image/png" },
+      { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+      { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    ],
+    "url": "https://barfight.io",
+    "screenshots": []
+}

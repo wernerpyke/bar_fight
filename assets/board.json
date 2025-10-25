@@ -1,0 +1,148 @@
+{"frames": {
+
+"board.png":
+{
+	"frame": {"x":0,"y":0,"w":360,"h":540},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":360,"h":540},
+	"sourceSize": {"w":360,"h":540}
+},
+"button_fail.png":
+{
+	"frame": {"x":360,"y":0,"w":310,"h":80},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":310,"h":80},
+	"sourceSize": {"w":310,"h":80}
+},
+"button_neutral.png":
+{
+	"frame": {"x":360,"y":310,"w":310,"h":80},
+	"rotated": true,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":310,"h":80},
+	"sourceSize": {"w":310,"h":80}
+},
+"button_success.png":
+{
+	"frame": {"x":0,"y":660,"w":310,"h":80},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":310,"h":80},
+	"sourceSize": {"w":310,"h":80}
+},
+"character_health.png":
+{
+	"frame": {"x":310,"y":540,"w":50,"h":50},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":50,"h":50},
+	"sourceSize": {"w":50,"h":50}
+},
+"character_stamina.png":
+{
+	"frame": {"x":310,"y":590,"w":50,"h":50},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":50,"h":50},
+	"sourceSize": {"w":50,"h":50}
+},
+"clock.png":
+{
+	"frame": {"x":360,"y":620,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_block_heal.png":
+{
+	"frame": {"x":0,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_damage_self.png":
+{
+	"frame": {"x":60,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_ghost.png":
+{
+	"frame": {"x":120,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_heal.png":
+{
+	"frame": {"x":180,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_incremental_heal.png":
+{
+	"frame": {"x":240,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_poison.png":
+{
+	"frame": {"x":300,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_shield.png":
+{
+	"frame": {"x":310,"y":680,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_stun.png":
+{
+	"frame": {"x":370,"y":680,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"effect_wind_up.png":
+{
+	"frame": {"x":360,"y":740,"w":60,"h":60},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":60,"h":60},
+	"sourceSize": {"w":60,"h":60}
+},
+"speech_bubble.png":
+{
+	"frame": {"x":0,"y":540,"w":310,"h":120},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":310,"h":120},
+	"sourceSize": {"w":310,"h":120}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "board.png",
+	"format": "RGBA8888",
+	"size": {"w":440,"h":800},
+	"scale": "0.5",
+	"smartupdate": "$TexturePacker:SmartUpdate:e93e78435e7f38553cf3b8a18367bc21:caa917f38c35304b3dd333679dd97f7b:961c0480ad3feb96a8427f3be42e3137$"
+}
+}

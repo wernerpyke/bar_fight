@@ -1,0 +1,28 @@
+{"frames": {
+
+"logo.png":
+{
+	"frame": {"x":1,"y":126,"w":630,"h":522},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":0,"w":630,"h":522},
+	"sourceSize": {"w":630,"h":630}
+},
+"menu_button.png":
+{
+	"frame": {"x":1,"y":1,"w":543,"h":123},
+	"rotated": false,
+	"trimmed": false,
+	"spriteSourceSize": {"x":0,"y":0,"w":543,"h":123},
+	"sourceSize": {"w":543,"h":123}
+}},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.0",
+	"image": "menu@1.75x.png",
+	"format": "RGBA8888",
+	"size": {"w":632,"h":649},
+	"scale": "0.875",
+	"smartupdate": "$TexturePacker:SmartUpdate:969011ac1c80a104fcacf3bd74f02770:1bdc39ad2a1300021b99d97be77c7601:7b7e7e26be05f07bb9fe19c39e268645$"
+}
+}

@@ -1,0 +1,26 @@
+{
+  "name": "rogue-card",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cssnano": "^4.1.10",
+    "eslint": "^6.8.0",
+    "eslint-plugin-import": "^2.22.0"
+  },
+  "dependencies": {
+    "@analytics/google-analytics": "^0.5.0",
+    "eventemitter3": "^4.0.5",
+    "gameanalytics": "^4.1.0",
+    "pixi-ease": "^3.0.4",
+    "pixi.js": "^5.3.3",
+    "regenerator-runtime": "^0.13.7",
+    "webfontloader": "^1.6.28"
+  }
+}

@@ -1,0 +1,10 @@
+export const BLACK = '#2A2A2A'
+export const GREY = '#a3a3a3'
+export const WHITE = '#FBFBF8'
+export const YELLOW = '#fade70'
+export const PINK = '#eb346d'
+
+export const HEAL = '#1ec62d'
+export const ATTACK = '#ff7070'
+export const BUFF = '#f1f676'
+export const DEBUFF = '#4a9bff'
